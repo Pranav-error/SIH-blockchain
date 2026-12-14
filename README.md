@@ -1,7 +1,7 @@
 # 🌿 HerBlock: Ayurvedic Herb Traceability System
 
 **A blockchain-powered supply chain traceability solution for Ayurvedic herbs**  
-Built for Smart India Hackathon 2024
+Built for Smart India Hackathon 2025
 
 HerBlock brings transparency, authenticity, and sustainability to the Ayurvedic herbal supply chain using a simulated blockchain ledger. Track herbs from farm to formulation with complete end-to-end verification.
 
@@ -335,7 +335,7 @@ SIH-blockchain/
 
 ## 📄 License
 
-This project is developed for Smart India Hackathon 2024.
+This project is developed for Smart India Hackathon 2025.
 
 ---
 
@@ -356,7 +356,7 @@ If you encounter any issues or have questions:
 
 ## 🎉 Acknowledgments
 
-- Smart India Hackathon 2024
+- Smart India Hackathon 2025
 - All contributors and team members
 - Open-source libraries and frameworks used in this project
 
